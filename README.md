@@ -21,6 +21,11 @@
 1. 下载仓库中的 `10x-learning` 文件夹（或对应 zip）
 2. 「+ 添加 → 上传技能」，上传包含 `SKILL.md` 的文件夹
 
+**备用：直接导入 SKILL.md 原文**
+
+若客户端只认单个文件，可粘贴原始文件链接（不带模板库附件）：
+`https://raw.githubusercontent.com/Desheng777/10x-learning/main/10x-learning/SKILL.md`
+
 ## 目录结构
 
 ```
